@@ -229,9 +229,9 @@ export default function HeroSection() {
           <ScrollReveal delayMs={240}>
             <div className="hs-dates">
               <div className="hs-dateRow">
-                <Pill icon={<CalendarIcon />}>4th April, Saturday</Pill>
+                <Pill icon={<CalendarIcon />}>5th April, Sunday</Pill>
                 <Pill icon={<ClockIcon />}>3 PM to 6 PM</Pill>
-                <Pill icon={<LocationIcon />}>Gachibowli</Pill>
+                <Pill icon={<LocationIcon />}>Bangalore</Pill>
               </div>
             </div>
             <div className="hs-offerBarInner">
