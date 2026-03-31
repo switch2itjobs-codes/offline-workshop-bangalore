@@ -244,7 +244,7 @@ export default function HeroSection() {
 
               <a
                 className="hs-joinBtn"
-                href="https://switch2itjobs.com/checkout/?add-to-cart=9783"
+                href="https://switch2itjobs.com/checkout/?add-to-cart=11281"
               >
                 Register Now
               </a>
@@ -367,7 +367,7 @@ export default function HeroSection() {
 
           <a
             className="hs-joinBtn"
-            href="https://switch2itjobs.com/checkout/?add-to-cart=9783"
+            href="https://switch2itjobs.com/checkout/?add-to-cart=11281"
           >
             Register Now
           </a>
